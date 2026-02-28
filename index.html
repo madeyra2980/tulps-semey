@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 </head>
 <body>
 
@@ -14,7 +15,7 @@
   <header id="header">
     <div class="container header-inner">
       <div class="logo">
-        <span class="logo-icon">🌷</span>
+        <span class="logo-icon"><i class="fa-solid fa-spa"></i></span>
         <div>
           <span class="logo-title">Тюльпаны</span>
           <span class="logo-city">г. Семей</span>
@@ -37,15 +38,15 @@
   <!-- HERO -->
   <section class="hero" id="home">
     <div class="hero-bg">
-      <div class="petal p1">🌷</div>
-      <div class="petal p2">🌷</div>
-      <div class="petal p3">🌷</div>
-      <div class="petal p4">🌷</div>
-      <div class="petal p5">🌸</div>
-      <div class="petal p6">🌸</div>
+      <div class="petal p1"><i class="fa-solid fa-spa"></i></div>
+      <div class="petal p2"><i class="fa-solid fa-spa"></i></div>
+      <div class="petal p3"><i class="fa-solid fa-spa"></i></div>
+      <div class="petal p4"><i class="fa-solid fa-spa"></i></div>
+      <div class="petal p5"><i class="fa-solid fa-leaf"></i></div>
+      <div class="petal p6"><i class="fa-solid fa-leaf"></i></div>
     </div>
     <div class="container hero-content">
-      <div class="hero-badge">🌷 Свежие тюльпаны каждый день</div>
+      <div class="hero-badge"><i class="fa-solid fa-spa"></i> Свежие тюльпаны каждый день</div>
       <h1>Букеты<br/><span class="gradient-text">из тюльпанов</span><br/>с любовью</h1>
       <p class="hero-sub">Самые свежие тюльпаны в Семее. Доставка по городу за 60 минут. Идеальный подарок на 8 Марта!</p>
       <div class="hero-btns">
@@ -57,7 +58,23 @@
         <div class="stat-divider"></div>
         <div class="stat"><strong>60 мин</strong><span>доставка</span></div>
         <div class="stat-divider"></div>
-        <div class="stat"><strong>5★</strong><span>рейтинг</span></div>
+        <div class="stat"><strong>5<i class="fa-solid fa-star"></i></strong><span>рейтинг</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO SECTION -->
+  <section class="video-section" id="video">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Наши цветы</span>
+        <h2>Живые <span class="gradient-text">тюльпаны</span></h2>
+        <p>Посмотри, какие красивые букеты мы создаём для вас каждый день</p>
+      </div>
+      <div class="video-wrapper">
+        <video autoplay muted loop playsinline>
+          <source src="assets/WhatsApp%20Video%202026-02-28%20at%2023.29.21.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
   </section>
@@ -73,7 +90,7 @@
       </div>
       <div class="march-visual">
         <div class="march-circle">
-          <div class="march-emoji">🌷</div>
+          <div class="march-emoji"><i class="fa-solid fa-spa"></i></div>
           <div class="march-number">8</div>
           <div class="march-month">МАРТА</div>
         </div>
@@ -85,95 +102,68 @@
   <section class="catalog" id="catalog">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">Наши букеты</span>
-        <h2>Выберите <span class="gradient-text">свой букет</span></h2>
-        <p>Свежие тюльпаны разных сортов и цветов. Составим букет под ваш запрос</p>
+        <span class="section-tag">Каталог</span>
+        <h2>Наши <span class="gradient-text">букеты</span></h2>
+        <p>Свежие тюльпаны прямо с теплицы — выбери свой идеальный букет</p>
       </div>
       <div class="catalog-grid">
 
-        <div class="card" data-aos="fade-up">
-          <div class="card-img card-img-1">
-            <div class="card-emoji">🌷</div>
-            <div class="card-badge">Хит продаж</div>
+        <div class="card">
+          <div class="card-photo">
+            <img src="assets/WhatsApp%20Image%202026-02-28%20at%2023.35.01.jpeg" alt="Красный шик" />
+            <span class="card-badge">Хит продаж</span>
           </div>
           <div class="card-body">
-            <h3>Букет «Нежность»</h3>
-            <p>11 розовых тюльпанов с зеленью, упакованных в крафт-бумагу</p>
+            <h3>Красный шик</h3>
+            <p>Роскошный монобукет из алых тюльпанов — 101 штука в шикарной упаковке</p>
             <div class="card-footer">
-              <span class="price">8 800 ₸</span>
-              <button class="btn-card" onclick="order('Нежность')">Заказать</button>
+              <span class="price">80 800 ₸</span>
+              <button class="btn-card" onclick="order('Красный шик — 101 тюльпан')">Заказать</button>
             </div>
           </div>
         </div>
 
-        <div class="card" data-aos="fade-up">
-          <div class="card-img card-img-2">
-            <div class="card-emoji">🌹</div>
-            <div class="card-badge card-badge-march">8 марта</div>
+        <div class="card">
+          <div class="card-photo">
+            <img src="assets/WhatsApp%20Image%202026-02-28%20at%2023.35.01-2.jpeg" alt="Красно-белый микс" />
+            <span class="card-badge card-badge-march">8 Марта</span>
           </div>
           <div class="card-body">
-            <h3>Букет «Страсть»</h3>
-            <p>21 красный тюльпан с декоративной лентой — классика любви</p>
+            <h3>Красно-белый микс</h3>
+            <p>Контрастное сочетание красных и белых тюльпанов — 101 штука, смотрится невероятно</p>
             <div class="card-footer">
-              <span class="price">16 800 ₸</span>
-              <button class="btn-card" onclick="order('Страсть')">Заказать</button>
+              <span class="price">80 800 ₸</span>
+              <button class="btn-card" onclick="order('Красно-белый микс — 101 тюльпан')">Заказать</button>
             </div>
           </div>
         </div>
 
-        <div class="card" data-aos="fade-up">
-          <div class="card-img card-img-3">
-            <div class="card-emoji">🌸</div>
+        <div class="card">
+          <div class="card-photo">
+            <img src="assets/WhatsApp%20Image%202026-02-28%20at%2023.35.01-3.jpeg" alt="Розово-белый микс" />
+            <span class="card-badge card-badge-new">Новинка</span>
           </div>
           <div class="card-body">
-            <h3>Букет «Весна»</h3>
-            <p>Микс разноцветных тюльпанов — жёлтые, фиолетовые, белые</p>
+            <h3>Розово-белый микс</h3>
+            <p>Нежное сочетание розовых и белых тюльпанов — 101 штука для особенного момента</p>
             <div class="card-footer">
-              <span class="price">12 000 ₸</span>
-              <button class="btn-card" onclick="order('Весна')">Заказать</button>
+              <span class="price">80 800 ₸</span>
+              <button class="btn-card" onclick="order('Розово-белый микс — 101 тюльпан')">Заказать</button>
             </div>
           </div>
         </div>
 
-        <div class="card" data-aos="fade-up">
-          <div class="card-img card-img-4">
-            <div class="card-emoji">💐</div>
-            <div class="card-badge card-badge-new">Новинка</div>
-          </div>
-          <div class="card-body">
-            <h3>Букет «Роскошь»</h3>
-            <p>51 премиальный тюльпан — идеальный подарок для особого человека</p>
-            <div class="card-footer">
-              <span class="price">40 800 ₸</span>
-              <button class="btn-card" onclick="order('Роскошь')">Заказать</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="card" data-aos="fade-up">
-          <div class="card-img card-img-5">
-            <div class="card-emoji">🌷</div>
-          </div>
-          <div class="card-body">
-            <h3>Монобукет белый</h3>
-            <p>15 белых тюльпанов — элегантность и чистота в каждом лепестке</p>
-            <div class="card-footer">
-              <span class="price">12 000 ₸</span>
-              <button class="btn-card" onclick="order('Монобукет белый')">Заказать</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="card card-custom" data-aos="fade-up">
-          <div class="card-img card-img-custom">
-            <div class="card-emoji">✨</div>
+        <div class="card card-custom">
+          <div class="card-photo card-photo-custom">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <span class="card-badge">Индивидуально</span>
           </div>
           <div class="card-body">
             <h3>Букет на заказ</h3>
             <p>Создадим букет по вашим пожеланиям — цвет, количество, оформление</p>
             <div class="card-footer">
-              <span class="price">от 2 000 ₸</span>
-              <button class="btn-card" onclick="order('индивидуальный')">Обсудить</button>
+              <span class="price">от 800 ₸</span>
+              <button class="btn-card" onclick="order('индивидуальный букет')">Обсудить</button>
             </div>
           </div>
         </div>
@@ -206,15 +196,10 @@
             <button onclick="setQty(51)">51 шт</button>
             <button onclick="setQty(101)">101 шт</button>
           </div>
-          <div class="calc-discount-info">
-            <div class="disc-item">🌷 от 11 шт — скидка <strong>5%</strong></div>
-            <div class="disc-item">🌷🌷 от 21 шт — скидка <strong>10%</strong></div>
-            <div class="disc-item">🌷🌷🌷 от 51 шт — скидка <strong>15%</strong></div>
-          </div>
         </div>
         <div class="calc-right">
           <div id="calcResult" class="calc-result"></div>
-          <a href="https://wa.me/77077523317" target="_blank" class="btn-primary full-width" id="calcOrderBtn">
+          <a href="https://wa.me/77006773078" target="_blank" class="btn-primary full-width" id="calcOrderBtn">
             Заказать в WhatsApp
           </a>
         </div>
@@ -231,22 +216,22 @@
       </div>
       <div class="why-grid">
         <div class="why-item">
-          <div class="why-icon">🌱</div>
+          <div class="why-icon"><i class="fa-solid fa-seedling"></i></div>
           <h3>Свежие цветы</h3>
           <p>Тюльпаны поступают к нам напрямую с теплиц — свежие каждый день</p>
         </div>
         <div class="why-item">
-          <div class="why-icon">🚗</div>
+          <div class="why-icon"><i class="fa-solid fa-truck-fast"></i></div>
           <h3>Быстрая доставка</h3>
           <p>Доставляем по всему Семею за 60 минут. Работаем 7 дней в неделю</p>
         </div>
         <div class="why-item">
-          <div class="why-icon">🎁</div>
+          <div class="why-icon"><i class="fa-solid fa-gift"></i></div>
           <h3>Упаковка в подарок</h3>
           <p>Красивое оформление, открытка и лента — всё включено в цену</p>
         </div>
         <div class="why-item">
-          <div class="why-icon">💬</div>
+          <div class="why-icon"><i class="fa-brands fa-whatsapp"></i></div>
           <h3>Онлайн-заказ</h3>
           <p>Заказывайте через WhatsApp или звонком — ответим за 5 минут</p>
         </div>
@@ -261,17 +246,17 @@
         <span class="section-tag">Доставка</span>
         <h2>Доставим букет<br/><span class="gradient-text">куда угодно</span></h2>
         <ul class="delivery-list">
-          <li>✅ Доставка по г. Семей — 500 ₸</li>
-          <li>✅ Экспресс-доставка (30 мин) — 1 000 ₸</li>
-          <li>✅ Бесплатная доставка при заказе от 8 000 ₸</li>
-          <li>✅ Работаем с 8:00 до 22:00 ежедневно</li>
-          <li>✅ 7 марта — круглосуточная доставка</li>
+          <li><i class="fa-solid fa-circle-check"></i> Доставка по г. Семей — 500 ₸</li>
+          <li><i class="fa-solid fa-circle-check"></i> Экспресс-доставка (30 мин) — 1 000 ₸</li>
+          <li><i class="fa-solid fa-circle-check"></i> Бесплатная доставка при заказе от 8 000 ₸</li>
+          <li><i class="fa-solid fa-circle-check"></i> Работаем с 8:00 до 22:00 ежедневно</li>
+          <li><i class="fa-solid fa-circle-check"></i> 7 марта — круглосуточная доставка</li>
         </ul>
         <a href="https://wa.me/77077523317" target="_blank" class="btn-primary">Заказать доставку</a>
       </div>
       <div class="delivery-map">
         <div class="map-placeholder">
-          <div class="map-pin">📍</div>
+          <div class="map-pin"><i class="fa-solid fa-location-dot"></i></div>
           <p><strong>г. Семей</strong></p>
           <p>ул. Шакарима, 25</p>
           <p>+7 707 752-33-17</p>
@@ -306,40 +291,40 @@
             <button type="submit" class="btn-primary full-width">Оставить заявку</button>
           </form>
           <div id="successMsg" class="success-msg" style="display:none">
-            🌷 Спасибо! Мы перезвоним вам в течение 5 минут
+            <i class="fa-solid fa-circle-check"></i> Спасибо! Мы перезвоним вам в течение 5 минут
           </div>
         </div>
         <div class="contact-links">
           <a href="tel:+77077523317" class="contact-item">
-            <div class="contact-icon">📞</div>
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
             <div>
               <span class="contact-label">Телефон</span>
               <span class="contact-value">+7 707 752-33-17</span>
             </div>
           </a>
           <a href="https://wa.me/77077523317" target="_blank" class="contact-item">
-            <div class="contact-icon">💬</div>
+            <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
             <div>
               <span class="contact-label">WhatsApp</span>
               <span class="contact-value">Написать сейчас</span>
             </div>
           </a>
           <a href="https://instagram.com/" target="_blank" class="contact-item">
-            <div class="contact-icon">📸</div>
+            <div class="contact-icon"><i class="fa-brands fa-instagram"></i></div>
             <div>
               <span class="contact-label">Instagram</span>
               <span class="contact-value">@tulips_semey</span>
             </div>
           </a>
           <div class="contact-item no-link">
-            <div class="contact-icon">📍</div>
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
             <div>
               <span class="contact-label">Адрес</span>
               <span class="contact-value">г. Семей, ул. Шакарима, 25</span>
             </div>
           </div>
           <div class="contact-item no-link">
-            <div class="contact-icon">🕐</div>
+            <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
             <div>
               <span class="contact-label">Часы работы</span>
               <span class="contact-value">Пн–Вс: 8:00 – 22:00</span>
@@ -354,13 +339,13 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="logo">
-        <span class="logo-icon">🌷</span>
+        <span class="logo-icon"><i class="fa-solid fa-spa"></i></span>
         <div>
           <span class="logo-title">Тюльпаны</span>
           <span class="logo-city">г. Семей</span>
         </div>
       </div>
-      <p class="footer-copy">© 2025 Тюльпаны Семей. Сделано с 🌷 для вас</p>
+      <p class="footer-copy">© 2025 Тюльпаны Семей. Сделано с <i class="fa-solid fa-heart footer-heart"></i> для вас</p>
       <div class="footer-links">
         <a href="tel:+77077523317">+7 707 752-33-17</a>
         <a href="https://wa.me/77077523317" target="_blank">WhatsApp</a>
@@ -379,12 +364,12 @@
   <div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
     <div class="modal" onclick="event.stopPropagation()">
       <button class="modal-close" onclick="closeModal()">✕</button>
-      <h3>🌷 Заказать букет</h3>
+      <h3><i class="fa-solid fa-spa modal-tulip"></i> Заказать букет</h3>
       <p id="modalBouquet"></p>
       <p>Позвоните или напишите нам:</p>
-      <a href="tel:+77077523317" class="btn-primary full-width">📞 +7 707 752-33-17</a>
+      <a href="tel:+77077523317" class="btn-primary full-width"><i class="fa-solid fa-phone"></i> +7 707 752-33-17</a>
       <br/><br/>
-      <a href="https://wa.me/77077523317" target="_blank" class="btn-secondary full-width">💬 WhatsApp</a>
+      <a href="https://wa.me/77077523317" target="_blank" class="btn-secondary full-width"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
     </div>
   </div>
 

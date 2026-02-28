@@ -36,14 +36,8 @@ function submitForm(e) {
 }
 
 // ===== CALCULATOR =====
+// ===== CALCULATOR =====
 const PRICE_PER_STEM = 800;
-
-function getDiscount(qty) {
-  if (qty >= 51) return 15;
-  if (qty >= 21) return 10;
-  if (qty >= 11) return 5;
-  return 0;
-}
 
 function updateCalc() {
   const input = document.getElementById('calcQty');
@@ -55,38 +49,17 @@ function updateCalc() {
   input.value = qty;
 
   const total = qty * PRICE_PER_STEM;
-  const discount = getDiscount(qty);
-  const saved = Math.round(total * discount / 100);
-  const discounted = total - saved;
-
-  // Determine what discount hint to show
-  let hint = '';
-  if (qty < 11) {
-    const need = 11 - qty;
-    hint = `<div class="calc-hint">💡 Добавь ещё <strong>${need} шт.</strong> — получишь скидку 5%</div>`;
-  } else if (qty < 21) {
-    const need = 21 - qty;
-    hint = `<div class="calc-hint">💡 Добавь ещё <strong>${need} шт.</strong> — скидка вырастет до 10%</div>`;
-  } else if (qty < 51) {
-    const need = 51 - qty;
-    hint = `<div class="calc-hint">💡 Добавь ещё <strong>${need} шт.</strong> — скидка вырастет до 15%</div>`;
-  }
 
   result.innerHTML = `
     <div class="calc-row"><span>Количество:</span><strong>${qty} шт.</strong></div>
     <div class="calc-row"><span>Цена за 1 шт:</span><strong>${PRICE_PER_STEM} ₸</strong></div>
-    <div class="calc-row"><span>Сумма:</span><strong>${total.toLocaleString('ru')} ₸</strong></div>
-    ${discount > 0 ? `
-    <div class="calc-row calc-discount-row"><span>Скидка ${discount}%:</span><strong>−${saved.toLocaleString('ru')} ₸</strong></div>
-    <div class="calc-row calc-total-row"><span>Итого к оплате:</span><strong>${discounted.toLocaleString('ru')} ₸</strong></div>
-    ` : `
     <div class="calc-row calc-total-row"><span>Итого:</span><strong>${total.toLocaleString('ru')} ₸</strong></div>
-    `}
-    ${hint}
   `;
 
   // Update WhatsApp order button with prefilled message
-  const msg = encodeURIComponent(`Привет! Хочу заказать ${qty} тюльпанов. Итого: ${discounted.toLocaleString('ru')} ₸`);
+  const msg = encodeURIComponent(
+    `Привет! Хочу заказать ${qty} тюльпанов. Итого: ${total.toLocaleString('ru')} ₸`
+  );
   orderBtn.href = `https://wa.me/77077523317?text=${msg}`;
 }
 
@@ -100,6 +73,7 @@ function changeQty(delta) {
 function setQty(n) {
   document.getElementById('calcQty').value = n;
   updateCalc();
+
   // Highlight active preset
   document.querySelectorAll('.calc-presets button').forEach(btn => {
     btn.classList.toggle('active', parseInt(btn.textContent) === n);
